@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        fieldset {
+            width: 50%;
+            margin: auto;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        .yellow-box {
+            background-color: #ededed;
+        }
+        .pink-box {
+            background-color: #ededed;
+        }
+        .red-box {
+            background-color: #ededed;
+        }
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1><b>My name is Thepsaavnh</b></h1>
+
+    <fieldset class="yellow-box">
+        <legend>My information</legend>
+        <table align="center">
+            <tr>
+                <td>Tel:</td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>E-mail:</td>
+                <td><input type="email" placeholder="Please enter your e-mail address"></td>
+            </tr>
+            <tr>
+                <td>Name & Surname:</td>
+                <td><input type="text" value="Thepsaavnh"></td>
+                <td>
+                    <select>
+                        <option>Miss</option>
+                        <option>Mr.</option>
+                        <option>Mrs.</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="password"></td>
+            </tr>
+            <tr>
+                <td>Address:</td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>Update:</td>
+                <td><textarea></textarea></td>
+            </tr>
+        </table>
+    </fieldset>
+
+    <fieldset class="pink-box">
+        <legend>UploadFile</legend>
+        <form method="post" enctype="multipart/form-data">
+            <table align="center">
+                <tr>
+                    <td>UploadFile:</td>
+                    <td><input type="file" name="upfile"></td>
+                </tr>
+            </table>
+        </form>
+    </fieldset>
+
+    <div class="button-container">
+        <fieldset>
+            <legend>Submit</legend>
+            <button type="submit">Submit form</button>
+        </fieldset>
+
+        <fieldset>
+            <legend>Reset</legend>
+            <button type="reset">Reset form</button>
+        </fieldset>
+
+        <fieldset>
+            <legend>Click</legend>
+            <button type="button">Click</button>
+        </fieldset>
+    </div>
+
+    <fieldset class="red-box">
+        <legend>Food Manu</legend>
+        <table align="center">
+            <tr>
+                <td>
+                    <select>
+                        <option>Soup</option>
+                        <option>Papaya</option>
+                        <option>Noodor</option>
+                        <option>Salat</option>
+                    </select>
+                </td>
+                <td>
+                    <select>
+                        <option>Cook</option>
+                    </select>
+                </td>
+                <td>
+                    <select>
+                        <option>Vanbar</option>
+                        <option>Nana</option>
+                        <option>Chicken</option>
+                        <option>Pic</option>
+                    </select>
+                </td>
+                <td>
+                    <select>
+                        <option>Cook</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+
+</body>
+</html>
